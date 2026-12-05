@@ -1,0 +1,4 @@
+C:\Users\nicho\Pictures\Live Wallpaper\SOOSTERIA_Color_Flow_1.0_Builder_v2_6\build\publish\Microsoft.Web.WebView2.Core.xml
+C:\Users\nicho\Pictures\Live Wallpaper\SOOSTERIA_Color_Flow_1.0_Builder_v2_6\build\publish\Microsoft.Web.WebView2.WinForms.xml
+C:\Users\nicho\Pictures\Live Wallpaper\SOOSTERIA_Color_Flow_1.0_Builder_v2_6\build\publish\Microsoft.Web.WebView2.Wpf.xml
+C:\Users\nicho\Pictures\Live Wallpaper\SOOSTERIA_Color_Flow_1.0_Builder_v2_6\build\publish\SoosteriaColorFlow.exe

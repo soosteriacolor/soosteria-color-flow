@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Vz+9+Rg1W6o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nicho\\Pictures\\Live Wallpaper\\SOOSTERIA_Color_Flow_1.0_Builder_v2_6\\src\\SoosteriaColorFlow.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nicho\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.34\\microsoft.net.illink.tasks.8.0.34.nupkg.sha512",
+    "C:\\Users\\nicho\\.nuget\\packages\\microsoft.web.webview2\\1.0.2903.40\\microsoft.web.webview2.1.0.2903.40.nupkg.sha512"
+  ],
+  "logs": []
+}
